@@ -129,17 +129,26 @@ As feridas somem. Vá para **A Voz da Porta** e, em seguida, para o **Santuário
 
 *Toque ou leia ao fim da sala. Esta é a primeira vez que a voz sai inteira, limpa, **sem eco nenhum**. Se você gravou as outras com a voz que usa para Zyan, grave esta igual, só que sem efeito: os jogadores precisam perceber que é a mesma voz.*
 
-> "Zyan.
-> Sou eu.
-> Você sempre soube.
->
-> Não olhe para o Monstro como se ele fosse o seu futuro. Ele é só o lugar de onde você voltou.
->
-> Venha. Tragam ele. Está na hora."
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). Gere com a mesma voz das outras salas e **não aplique nenhum efeito depois**: nem eco, nem estática.*
 
-**Se a sala foi vencida, acrescente:**
+**Bloco 1 — para Zyan *(calma, íntima, como quem fala consigo mesmo)***
 
-> "E as memórias que doem são suas. As que não doem nunca foram."
+```
+[softly] Zyan.
+[calmly] Sou eu.
+[warmly] Você sempre soube.
+[gently] Não olhe para o Monstro como se ele fosse o seu futuro... [sighs] ele é só o lugar de onde você voltou.
+[calmly] Venha. Tragam ele. [softly] Está na hora.
+```
+
+**Bloco 2 — só se a sala foi vencida**
+
+```
+[tenderly] E as memórias que doem... são suas. [whispers] As que não doem nunca foram.
+```
+
+**Leitura sem áudio:** o texto é o mesmo, sem as tags.
+
 
 ---
 

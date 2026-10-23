@@ -116,19 +116,33 @@ As feridas somem.
 
 *Toque ou leia ao fim da sala. A voz agora está quase limpa: frases inteiras, sem estática, só um eco leve no fim de cada uma.*
 
-> "Vocês são os herdeiros da luz que não apagou.
-> Por trezentos anos, eu escondi o caminho de cada um de vocês dos olhos dele.
-> Ele escolheu o futuro em que vence — e não sabe que esse futuro passa por vocês.
-> Preciso falar com vocês. Falta pouco."
->
-> *(para Vex)*
-> "Vex. O código na Sala de Cifras... eu deixei para você achar.
-> Ninguém aqui está morrendo por sua causa. Estão vivendo por escolha."
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). O eco leve vem depois, na edição do áudio.*
 
-**Se a sala foi vencida, acrescente:**
+**Bloco 1 — para o grupo** *(cansada, antiga, mas pela primeira vez segura do que diz)*
 
-> "Na torre, só uma voz de ferro abre a última porta.
-> E os mais velhos de vocês vão querer ir na frente. Não deixem que vão sozinhos."
+```
+[softly] Vocês são os herdeiros... da luz que não apagou.
+[slowly] Por trezentos anos... eu escondi o caminho de cada um de vocês... dos olhos dele.
+[sighs] Ele escolheu o futuro em que vence... [whispers] e não sabe que esse futuro passa por vocês.
+[urgently, softly] Preciso falar com vocês. [exhales] Falta pouco.
+```
+
+**Bloco 2 — para Vex** *(mais perto, com carinho, quase de igual para igual)*
+
+```
+[warmly] Vex.
+[softly] O código na Sala de Cifras... eu deixei para você achar.
+[gently] Ninguém aqui está morrendo por sua causa. [sighs] Estão vivendo... por escolha.
+```
+
+**Bloco 3 — só se a sala foi vencida** *(grave, um aviso; a última frase quase um pedido)*
+
+```
+[serious] Na torre... só uma voz de ferro abre a última porta.
+[worried] E os mais velhos de vocês vão querer ir na frente. [whispers] Não deixem que vão sozinhos.
+```
+
+**Leitura sem áudio:** se preferir ler em voz alta, o texto é o mesmo, sem as tags.
 
 *Esta última frase é o aviso sobre os Mestres, que vão atacar Ixaris por conta própria e acabar capturados. Se o grupo der atenção a ela, veja "Adaptando" no capítulo principal.*
 

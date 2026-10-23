@@ -111,14 +111,28 @@ A silhueta não pode ser atacada (ataques a atravessam). Ela só some quando Lio
 
 *Toque ou leia ao fim da sala, com o grupo de volta ao corredor de espelhos. Esta é a voz mais quebrada de todas: estática, cortes no meio das palavras, eco longo.*
 
-> "...vo... cês... *(estática)* ...her... deiros...
-> ...da luz... que não... apa— *(chiado)*
-> ...a linha... *(pausa)* ...fui eu...
-> ...a linha... era... eu..."
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). A estática e o eco longo vêm depois, na edição do áudio.*
 
-**Se a sala foi vencida, acrescente:**
+**Bloco 1 — para o grupo *(quase sem forças, como alguém falando de muito longe)***
 
-> "...a torre... *(estática)* ...não... fica... parada..."
+```
+[whispers] Vo... cês...
+[strained] her... deiros...
+[breathy] da luz... que não... apa—
+[exhales]
+[whispers] a linha...
+[slowly] fui eu...
+[fading] a linha... era... eu...
+```
+
+**Bloco 2 — só se a sala foi vencida**
+
+```
+[whispers] a torre...
+[strained] não... fica... parada...
+```
+
+**Leitura sem áudio:** o texto é o mesmo, sem as tags.
 
 *Para quem prestou atenção:* "a linha" é a linha no mapa que guiou Patches até Ilyn. A Porta está contando que foi ela.
 

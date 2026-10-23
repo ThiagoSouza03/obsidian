@@ -174,12 +174,12 @@ O grupo tem de três a cinco dias antes que o Conselho se reúna. Cada personage
 - **A sucata do inimigo.** As carcaças têm peças de padrão militar desconhecido. **Percepção CD 15** nota que algumas ainda estão boas, e que encaixariam na Ghost.
 - **A conversa com Patches.** Lio puxa Patches para fora da escotilha. A conversa é sobre o lugar dos dois nessa guerra. Use as falas abaixo; a coluna da esquerda é o que Lio "traduz" para a mesa, a da direita é o que Patches realmente disse (só o jogador de Lio deveria saber — passe num bilhete, se quiser).
 
-| O que Lio pode traduzir | O que Patches realmente disse |
-|---|---|
-| "Ele disse que a Ghost precisa de escudos melhores." | "Da próxima vez que você me mandar ficar, eu vou de novo. E da outra também." |
-| "Ele tá reclamando das peças dos droides." | "Essas peças vieram deles. Vou colocar na nossa nave mesmo assim. Ironia é a única coisa que me sobrou." |
-| "Ele disse que não sabe o que foi aquela linha no mapa." | "Eu sei o que foi. Não tenho palavra pra isso. Ninguém tem. Era alguém." |
-| "Ele vai com a gente. Não adianta discutir." | "Se um dia eu ficar pra trás, a culpa não vai ser sua. Nunca foi." |
+| O que Lio pode traduzir                                  | O que Patches realmente disse                                                                            |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| "Ele disse que a Ghost precisa de escudos melhores."     | "Da próxima vez que você me mandar ficar, eu vou de novo. E da outra também."                            |
+| "Ele tá reclamando das peças dos droides."               | "Essas peças vieram deles. Vou colocar na nossa nave mesmo assim. Ironia é a única coisa que me sobrou." |
+| "Ele disse que não sabe o que foi aquela linha no mapa." | "Eu sei o que foi. Não tenho palavra pra isso. Ninguém tem. Era alguém."                                 |
+| "Ele vai com a gente. Não adianta discutir."             | "Se um dia eu ficar pra trás, a culpa não vai ser sua. Nunca foi."                                       |
 
 Não existe teste aqui. A cena termina quando Lio decide se Patches vai, oficialmente, como copiloto da Ghost, ou se Lio vai mandá-lo ficar de novo (e Patches vai de novo, de qualquer jeito). A última fala de Patches prepara a sala do medo de Lio: guarde a reação do jogador.
 
@@ -210,11 +210,11 @@ Não existe resposta certa. A resposta decide qual cristal responde a ele. Depoi
 
 **Tesouro — O Cristal de Kael (regra da casa).** Os bônus são pequenos de propósito: o personagem já é forte o bastante.
 
-| Cristal | Combina com uma resposta sobre... | Efeito |
-|---|---|---|
-| **Cristal da Guarda** | proteger alguém | +1 em Reflexos enquanto empunhar o sabre. |
-| **Cristal da Mão Firme** | controle, contenção | +1 nas jogadas de ataque com o sabre. |
-| **Cristal do Eco** | sacrifício, renúncia | Uma vez por sessão, quando um aliado adjacente cair a 0 PV, Kael pode se mover até 2 quadrados como reação e ficar entre ele e o atacante. |
+| Cristal                  | Combina com uma resposta sobre... | Efeito                                                                                                                                     |
+| ------------------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Cristal da Guarda**    | proteger alguém                   | +1 em Reflexos enquanto empunhar o sabre.                                                                                                  |
+| **Cristal da Mão Firme** | controle, contenção               | +1 nas jogadas de ataque com o sabre.                                                                                                      |
+| **Cristal do Eco**       | sacrifício, renúncia              | Uma vez por sessão, quando um aliado adjacente cair a 0 PV, Kael pode se mover até 2 quadrados como reação e ficar entre ele e o atacante. |
 
 ## Área 3 — O Jardim de Meditação (Kalkar e Seris Tal)
 
@@ -245,11 +245,11 @@ Não existe resposta certa. A resposta decide qual cristal responde a ele. Depoi
 
 **Encontros — Quebrando o núcleo (desafio de perícia).** Vex precisa de **3 sucessos antes de 2 falhas**. Cada tentativa leva algumas horas. Outros personagens podem ajudar (**prestar auxílio**, +2), mas só Vex faz o teste principal.
 
-| Tentativa | Teste | Sucesso revela |
-|---|---|---|
-| 1ª camada | **Usar Computador CD 20** | O protocolo de identificação da frota (os droides se reconhecem por ele). |
-| 2ª camada | **Usar Computador CD 22** ou **Mecânica CD 22** | Uma memória de comando: o sinal da frota vem de "uma torre que se move". |
-| 3ª camada | **Usar Computador CD 25** | A **assinatura completa da frota**, gravada num módulo que alguém poderá carregar. |
+| Tentativa | Teste                                           | Sucesso revela                                                                     |
+| --------- | ----------------------------------------------- | ---------------------------------------------------------------------------------- |
+| 1ª camada | **Usar Computador CD 25**                       | O protocolo de identificação da frota (os droides se reconhecem por ele).          |
+| 2ª camada | **Usar Computador CD 22** ou **Mecânica CD 22** | Uma memória de comando: o sinal da frota vem de "uma torre que se move".           |
+| 3ª camada | **Usar Computador CD 25**                       | A **assinatura completa da frota**, gravada num módulo que alguém poderá carregar. |
 
 Bônus escondido: qualquer sucesso também revela um fragmento que não foi gravado por Ixaris — as coordenadas das Ruínas de Kaleth, repetidas em loop. Ninguém sabe quem as colocou ali. (Foi a Porta.)
 
@@ -278,13 +278,13 @@ Bônus escondido: qualquer sucesso também revela um fragmento que não foi grav
 
 Os jogadores já criaram os personagens que vão interpretar nas Sessões 17 e 18 (veja `Funções dos Substitutos (Sessões 17 e 18).md`). Vale fazer cada um aparecer nesta sessão, como personagem do Mestre, para que a mesa os conheça antes de jogar com eles:
 
-| Função | Onde aparecer nesta sessão |
-|---|---|
-| **A Chave Viva** (Forja) | Na cena final da Conclusão, quando Vex grava o código. |
-| **O Mapa Vivo** (Forja) | No Hangar Sul (Área 1), mexendo na sucata dos droides e reconhecendo peças da Forja. |
-| **A Âncora** (Torre) | No Conselho de Guerra (Parte 2), como capitão ou capitã da *Vigília de Tython*. |
-| **A Voz de Ferro** (Torre) | Na Sala de Cifras (Área 4), recebendo o módulo de assinatura. |
-| **O Corte** (Torre) | No hangar ou na Sala de Cifras, como alguém da equipe técnica da Ordem. |
+| Função                     | Onde aparecer nesta sessão                                                           |
+| -------------------------- | ------------------------------------------------------------------------------------ |
+| **A Chave Viva** (Forja)   | Na cena final da Conclusão, quando Vex grava o código.                               |
+| **O Mapa Vivo** (Forja)    | No Hangar Sul (Área 1), mexendo na sucata dos droides e reconhecendo peças da Forja. |
+| **A Âncora** (Torre)       | No Conselho de Guerra (Parte 2), como capitão ou capitã da *Vigília de Tython*.      |
+| **A Voz de Ferro** (Torre) | Na Sala de Cifras (Área 4), recebendo o módulo de assinatura.                        |
+| **O Corte** (Torre)        | No hangar ou na Sala de Cifras, como alguém da equipe técnica da Ordem.              |
 
 ---
 
@@ -299,11 +299,11 @@ Os jogadores já criaram os personagens que vão interpretar nas Sessões 17 e 1
 
 **Como a reunião funciona.** Existem três propostas na mesa, cada uma defendida por um Mestre. Os jogadores podem apoiar uma, misturar duas ou propor outra coisa. Cada jogador que argumentar faz um teste (**Diplomacia**, **Enganar** ou **Conhecimento (Tática)**, CD 20). Cada sucesso vale **1 Voto** para a proposta que ele defendeu. Um argumento muito bem interpretado vale um Voto sem teste.
 
-| Proposta | Quem defende | O que é |
-|---|---|---|
-| **A Muralha** | Mestre Odan Varel | Fortificar Tython e os aliados restantes. Esperar Ixaris vir. |
-| **A Lança** | Mestre Dren Kot e Mestra Yelara Venn | Os Mestres atacam Ixaris diretamente, onde ele estiver. |
-| **O Cego** | Mestre Halren Vos | Qualquer plano que Ixaris consiga ver já está perdido. Primeiro é preciso descobrir como agir sem que ele veja. |
+| Proposta      | Quem defende                         | O que é                                                                                                         |
+| ------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| **A Muralha** | Mestre Odan Varel                    | Fortificar Tython e os aliados restantes. Esperar Ixaris vir.                                                   |
+| **A Lança**   | Mestre Dren Kot e Mestra Yelara Venn | Os Mestres atacam Ixaris diretamente, onde ele estiver.                                                         |
+| **O Cego**    | Mestre Halren Vos                    | Qualquer plano que Ixaris consiga ver já está perdido. Primeiro é preciso descobrir como agir sem que ele veja. |
 
 **O ponto de virada.** Não importa quantos Votos cada proposta receba: em algum momento, alguém precisa dizer em voz alta o problema central — **Ixaris enxerga o futuro**. Se nenhum jogador chegar nisso, Halren Vos chega:
 
@@ -370,6 +370,67 @@ Toque as faixas na ordem. Entre elas, deixe os jogadores reagirem. Se alguém fa
 > "...Kaleth... antes que ele... veja...
 > ...antes que... o ferro... cante..."
 > *(o tom grave sobe até um chiado e corta de uma vez)*
+
+#### Versão para o ElevenLabs (Eleven v3)
+
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). A estática e o eco longo vêm depois, na edição do áudio. Gere cada bloco como um arquivo separado.*
+
+**Faixa 1 — A Chegada.** Não tem fala: gere no **ElevenLabs Efeitos Sonoros**, com cerca de 20 segundos, usando este texto (em inglês):
+
+```
+Low continuous eerie drone like wind blowing through a narrow crack in ancient stone, overlapping unintelligible ghostly whispers slowly panning left and right, ending with a single long deep breath. Cinematic sci-fi temple ambience.
+```
+
+**Faixa 2 — O Chamado**
+
+```
+[whispers] vocês...
+[strained] her... deiros...
+[breathy] devemos...
+[whispers] ele vê...
+[fading] preciso... falar...
+```
+
+**Faixa 3 — O Caminho**
+
+```
+[whispers] onde a pedra lembra...
+[slowly] onde o medo... abre a porta...
+[strained] Kaleth... Ka... leth...
+[breathy] venham... juntos... só juntos...
+[whispers] sozinhos... vocês caem...
+```
+
+**Falas de resposta** *(um arquivo curto para cada)*
+
+```
+[whispers] não há... tempo...
+```
+
+```
+[slowly] eu... conheço... vocês... antes de vocês...
+```
+
+```
+[breathy] não tenham medo... de mim... [whispers] tenham medo... dele...
+```
+
+```
+[strained] lá... em Kaleth... lá eu... consigo...
+```
+
+**A Despedida**
+
+```
+[whispers] Kaleth... antes que ele... veja...
+[fading] antes que... o ferro... cante...
+```
+
+O chiado final que corta a voz pode ser gerado no **Efeitos Sonoros** (cerca de 3 segundos):
+
+```
+Low hum rising quickly into a harsh electric hiss that cuts off abruptly into silence.
+```
 
 **Notas de gravação (valem para todas as falas da Porta, aqui e no templo):**
 - Grave com **a mesma voz que você usa para os momentos de Zyan**, um pouco mais suave e mais lenta. Processe com eco longo (reverb de catedral) e uma segunda camada da mesma fala, atrasada meio segundo e com volume baixo.
@@ -520,6 +581,71 @@ A Sala 5 termina direto na Área T4.
 > Eu vou voltar para você. Tudo que é seu volta junto. O que não é seu, vai embora para sempre.
 >
 > Você não precisa fazer nada. Só não fuja."
+
+#### A Súplica — versão para o ElevenLabs (Eleven v3)
+
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). Sem efeito nenhum depois: a voz está inteira. Gere cada parte como um arquivo separado, para poder pausar entre elas.*
+
+**Parte 1 — Quem ela é**
+
+```
+[calmly] Eu sou a Porta. [softly] E eu sou ele.
+[slowly] Quando ele voltou da escuridão... não voltou inteiro.
+A maior parte dele, a parte que ainda acreditava, ficou do lado de fora do corpo.
+[sighs] A escuridão ficou com a carne. Eu fiquei com o resto.
+[gently] Somos a mesma pessoa. Eu sou só o que ele esqueceu que era.
+```
+
+**Parte 2 — Por que agora**
+
+```
+[softly] Vocês me ouviram em pedaços... porque eu era só um pedaço.
+Cada sala que vocês atravessaram juntos me devolveu um pouco da voz.
+[warmly] E cada dia que ele viveu na luz, desde que voltou, me deixou mais forte.
+[serious] Isto é uma súplica... e é a última.
+[softly] É a última vez que eu falo com vocês como alguma coisa separada dele. [exhales] Eu finalmente sou forte o bastante para voltar para casa.
+```
+
+**Parte 3 — Os trezentos anos**
+
+```
+[serious] Ixaris enxerga o futuro. Não um... todos.
+E escolhe sempre o caminho que leva à vitória dele.
+[slowly] Por trezentos anos... eu escondi vocês.
+Escondi o fio que levava até vocês, as famílias de vocês, o caminho de cada um até esta sala.
+[wistfully] Do lado de fora do corpo, o tempo não corre em linha... eu acordei no meio dele, e já estava tecendo antes de ele nascer.
+[sighs] Não me perguntem como. Eu também não sei.
+[softly] Só sei que funcionou. Ele nunca viu vocês chegando.
+```
+
+**Parte 4 — Por que vocês**
+
+```
+[slowly] O futuro que ele escolheu termina numa sala... com ele de frente para vocês.
+[serious] Ele acha que é a vitória dele. É a única chance que a galáxia tem.
+[warmly] Eu não escolhi vocês por serem os mais fortes. [softly] Escolhi porque são os únicos que ele não consegue ver.
+```
+
+**Parte 5 — O plano**
+
+```
+[serious] Ele ainda não pode ser derrubado. A Forja o mantém neste mundo e alimenta a frota.
+Duas coisas precisam cair antes dele.
+[slowly] Primeiro, o coração da Forja: a central de energia enterrada sob o antigo templo Sith do mundo-forja. Sem ela, não há mais armas... nem energia para transmitir.
+[slowly] Depois, a torre: a torre de transmissão que liga a Forja à frota de droides. Sem ela, a frota fica surda e cega.
+[serious] Só então ele pode ser enfrentado. [whispers] E não pode ser na ordem errada.
+```
+
+**Parte 6 — Para Zyan**
+
+```
+[softly] Agora é a sua vez.
+[gently] Você tem medo de que o Monstro seja o que sobrou de verdade. Não é.
+Você tem medo de que as lembranças do trono e do fogo sejam suas. [sighs] Não são.
+Elas entraram em você quando você caiu, como fumaça entra numa casa. [warmly] Eu vou levar a fumaça embora.
+[tenderly] Eu vou voltar para você. Tudo que é seu volta junto. O que não é seu... vai embora para sempre.
+[whispers] Você não precisa fazer nada. Só não fuja.
+```
 
 ### A Fusão
 

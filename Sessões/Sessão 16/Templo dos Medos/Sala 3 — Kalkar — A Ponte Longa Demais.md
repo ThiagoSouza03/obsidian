@@ -1,4 +1,4 @@
-# SALA 3 — A PONTE LONGA DEMAIS
+ # SALA 3 — A PONTE LONGA DEMAIS
 
 *Templo dos Medos, terceira sala. Âncora: **Kalkar**. Duração alvo: 25 a 30 minutos.*
 
@@ -123,18 +123,33 @@ As feridas somem. Se Kalkar atravessou sem raiva, aplique a Expiação: **-1 Pon
 
 *Toque ou leia ao fim da sala. Agora as frases já se completam. Pouca estática, pausas menores, eco ainda presente.*
 
-> "Vocês... herdeiros da luz que não apagou.
-> Devemos impedir o Imperador.
-> Ele vê tudo... menos vocês.
-> Eu escondi vocês... por trezentos invernos."
->
-> *(para Kalkar)*
-> "Kalkar... a mão que falta não é o que você perdeu.
-> E você não está sozinho. Nunca esteve."
+*Texto pronto para o **ElevenLabs (modelo Eleven v3)**: cole cada bloco como está. As tags entre colchetes ficam em inglês e não são faladas; as reticências fazem as pausas (o v3 não aceita a tag `<break>`). Sem estática desta vez; o eco ainda entra na edição do áudio.*
 
-**Se a sala foi vencida, acrescente:**
+**Bloco 1 — para o grupo *(frases inteiras pela primeira vez; cansada, mas firme)***
 
-> "...e, na Forja, só a mão certa acorda o fogo."
+```
+[slowly] Vocês... herdeiros da luz que não apagou.
+[serious] Devemos impedir o Imperador.
+[softly] Ele vê tudo... menos vocês.
+[sighs] Eu escondi vocês... por trezentos invernos.
+```
+
+**Bloco 2 — para Kalkar *(com ternura, sem pena)***
+
+```
+[gently] Kalkar...
+[softly] a mão que falta não é o que você perdeu.
+[warmly] E você não está sozinho. [exhales] Nunca esteve.
+```
+
+**Bloco 3 — só se a sala foi vencida**
+
+```
+[whispers] E, na Forja... só a mão certa acorda o fogo.
+```
+
+**Leitura sem áudio:** o texto é o mesmo, sem as tags.
+
 
 ---
 
