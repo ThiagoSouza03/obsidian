@@ -67,11 +67,11 @@ O jogador mantém a experiência do próprio personagem principal: ao final do p
 
 A Forja não sabe que o grupo está ali. Ainda. Acompanhe um marcador de **Alerta**, de 0 a 5, à vista da mesa.
 
-| O Alerta sobe +1 quando... | Efeito ao atingir... |
-|---|---|
-| Um teste de Furtividade em grupo falha | **2:** cada combate seguinte recebe +2 **Legionários Imortais**. |
-| Um combate dura mais de 4 rodadas | **3:** as portas entre as áreas se trancam; abrir exige **Mecânica CD 20** ou **Usar Computador CD 20**. |
-| Um alarme é disparado (descrito nas áreas) | **4:** as duas **Sentinelas da Forja** do Átrio recuam para o Coração (Área F7). |
+| O Alerta sobe +1 quando...                 | Efeito ao atingir...                                                                                                    |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Um teste de Furtividade em grupo falha     | **2:** cada combate seguinte recebe +2 **Legionários Imortais**.                                                        |
+| Um combate dura mais de 4 rodadas          | **3:** as portas entre as áreas se trancam; abrir exige **Mecânica CD 20** ou **Usar Computador CD 20**.                |
+| Um alarme é disparado (descrito nas áreas) | **4:** as duas **Sentinelas da Forja** do Átrio recuam para o Coração (Área F7).                                        |
 | O grupo liberta os trabalhadores (Área F3) | **5:** o **Colosso da Forja** sobe até o Átrio e luta lá, sem acesso ao canal de metal derretido (perde a regeneração). |
 
 O Alerta nunca desce. O nível 5 parece pior, mas tem um lado bom: o Colosso longe do canal é mais fácil de derrubar. Deixe os jogadores perceberem isso sozinhos.
@@ -124,7 +124,7 @@ Enquanto Zyan estiver vivo, Ixaris não consegue prever o grupo. Nesta sessão, 
 **Encontros.** Uma patrulha de **4 Legionários Imortais** percorre os trilhos.
 
 - **Furtividade em grupo CD 17** (todos rolam; passa se metade ou mais passar). O Mapa Vivo dá +2 a todos enquanto o grupo o seguir. A Semente impõe -2 a quem a carrega.
-- **Falha:** o Alerta sobe +1 e a patrulha nota movimento. Se o grupo eliminar os 4 Legionários em até 2 rodadas, nenhum alarme dispara. Se não, **alarme** (+1 Alerta).
+- **Falha:** o Alerta sobe +1 e a patrulha nota movimento. Se o grupo eliminar os 4 Legionários em até 2 rodadas, nenhum alarme dispara. Se não, **alarme** (+1 bbAlerta).
 
 **Tesouro.** Um dos transportadores carrega **2 granadas iônicas** (dano 4d6 de íons; contra droides e construtos, dano dobrado). **Percepção CD 15** para notar a caixa marcada.
 

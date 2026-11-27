@@ -20,3 +20,4 @@
 - Droide: imune a efeitos mentais; dano de íons causa o dobro
 - Prioriza quem estiver carregando a Semente, se perceber o que é (**Percepção** dela contra **Furtividade** de quem carrega)
 - **Onde aparece:** F4 (2, ativam quando alguém pisa no círculo central). Com Alerta 4, recuam para F7 e esperam lá.
+![[Pasted image 20261031021222.png]]

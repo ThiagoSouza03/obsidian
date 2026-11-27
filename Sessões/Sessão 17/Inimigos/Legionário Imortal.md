@@ -1,4 +1,4 @@
-**ND 5 | Droide de Batalha Médio — aparece em grupos de 4 a 6**
+ **ND 5 | Droide de Batalha Médio — aparece em grupos de 4 a 6**
 
 **Inic** +6 | **Sentidos** Percepção +6, visão no escuro
 
